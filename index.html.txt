@@ -1,0 +1,146 @@
+<!DOCTYPE html>
+<html lang="zh">
+<head>
+    <meta charset="UTF-8">
+    <title>Learn Chinese Travel - Beijing</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            margin: 0;
+            background-color: #f5f5f5;
+        }
+        header {
+            background-color: #d32f2f;
+            color: white;
+            padding: 20px;
+            text-align: center;
+        }
+        nav {
+            background-color: #333;
+            padding: 10px;
+            text-align: center;
+        }
+        nav a {
+            color: white;
+            margin: 0 15px;
+            text-decoration: none;
+        }
+        .container {
+            padding: 20px;
+        }
+        .card {
+            background: white;
+            padding: 20px;
+            margin-bottom: 20px;
+            border-radius: 10px;
+        }
+        h2 {
+            color: #d32f2f;
+        }
+        .level {
+            background-color: #eee;
+            padding: 10px;
+            margin-top: 10px;
+            border-radius: 8px;
+        }
+        footer {
+            text-align: center;
+            padding: 10px;
+            background: #333;
+            color: white;
+        }
+    </style>
+</head>
+
+<body>
+
+<header>
+    <h1>Learn Chinese Travel</h1>
+    <p>Learn Chinese while exploring China 🇨🇳</p>
+</header>
+
+<nav>
+    <a href="#">Home</a>
+    <a href="#">Cities</a>
+    <a href="#">Learn</a>
+    <a href="#">Quiz</a>
+</nav>
+
+<div class="container">
+
+    <!-- 景点介绍 -->
+    <div class="card">
+        <h2>🏯 The Great Wall 长城</h2>
+
+        <h3>📘 Beginner Chinese（初级）</h3>
+        <div class="level">
+            <p>长城在北京。长城很长，也很有名。很多人来这里旅游。</p>
+        </div>
+
+        <h3>📗 Intermediate Chinese（中级）</h3>
+        <div class="level">
+            <p>长城是中国最著名的历史建筑之一，有两千多年的历史，是世界文化遗产。</p>
+        </div>
+
+        <h3>🌍 English</h3>
+        <p>The Great Wall is one of the most famous historical sites in China, with a history of over 2000 years.</p>
+    </div>
+
+    <!-- 词汇 -->
+    <div class="card">
+        <h2>🧠 Key Vocabulary</h2>
+        <ul>
+            <li>长城 - Great Wall</li>
+            <li>门票 - ticket</li>
+            <li>排队 - queue</li>
+            <li>游客 - tourist</li>
+        </ul>
+    </div>
+
+    <!-- 文化解释 -->
+    <div class="card">
+        <h2>🏮 Cultural Tip</h2>
+        <p>
+            长城最初是为了防御外敌而建造的。今天，它象征着中国的历史和文化。
+            It was originally built for defense and now represents Chinese history and culture.
+        </p>
+    </div>
+
+    <!-- 实用信息 -->
+    <div class="card">
+        <h2>🧳 Travel Info</h2>
+        <ul>
+            <li>📍 Location: Beijing</li>
+            <li>🚇 Transport: Take subway + bus</li>
+            <li>🎟 Ticket: About 40 RMB</li>
+            <li>⏰ Best time: Spring & Autumn</li>
+        </ul>
+    </div>
+
+    <!-- 情境对话 -->
+    <div class="card">
+        <h2>💬 Travel Dialogue</h2>
+        <p><strong>A:</strong> 请问，长城的门票多少钱？</p>
+        <p><strong>B:</strong> 门票是40元。</p>
+        <p><strong>A:</strong> 谢谢！</p>
+    </div>
+
+    <!-- 小测验 -->
+    <div class="card">
+        <h2>📝 Quick Quiz</h2>
+        <p>“门票”是什么意思？</p>
+        <ul>
+            <li>A. food</li>
+            <li>B. ticket ✅</li>
+            <li>C. hotel</li>
+        </ul>
+    </div>
+
+</div>
+
+<footer>
+    <p>© 2026 Learn Chinese Travel Project</p>
+</footer>
+
+</body>
+</html>
